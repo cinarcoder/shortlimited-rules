@@ -1,6 +1,6 @@
 {
-  "version": 5,
-  "minAppVersion": 9,
+  "version": 6,
+  "minAppVersion": 10,
   "platforms": [
     {
       "id": "youtube",
@@ -40,6 +40,7 @@
     },
     {
       "id": "web",
+      "premium": true,
       "name": "YouTube",
       "sectionName": "Shorts",
       "type": "browser",
