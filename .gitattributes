@@ -1,0 +1,3 @@
+# İmzalı kural dosyaları birebir kalmalı: satır sonları değişirse imza tutmaz.
+remote-rules/rules.json -text
+remote-rules/rules.json.sig -text
