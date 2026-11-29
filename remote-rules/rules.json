@@ -1,6 +1,7 @@
 {
-  "version": 6,
+  "version": 7,
   "minAppVersion": 10,
+  "latestAppVersion": 12,
   "platforms": [
     {
       "id": "youtube",
