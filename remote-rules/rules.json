@@ -1,5 +1,5 @@
 {
-  "version": 7,
+  "version": 8,
   "minAppVersion": 10,
   "latestAppVersion": 12,
   "platforms": [
@@ -27,6 +27,8 @@
     },
     {
       "id": "tiktok",
+      "enabled": false,
+      "maintenance": true,
       "name": "TikTok",
       "premium": true,
       "type": "app",
